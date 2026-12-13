@@ -265,7 +265,7 @@ final class CameraManager: NSObject, ObservableObject {
 
     private func addPreviewConnection(input: AVCaptureDeviceInput, device: AVCaptureDevice, layer: AVCaptureVideoPreviewLayer, mirrored: Bool) {
         guard let port = input.ports(for: .video, sourceDeviceType: device.deviceType, sourceDevicePosition: device.position).first else { return }
-        let connection = AVCaptureConnection(inputPorts: [port], videoPreviewLayer: layer)
+        let connection = AVCaptureConnection(inputPort: port, videoPreviewLayer: layer)
         guard session.canAddConnection(connection) else { return }
         session.addConnection(connection)
         configureConnection(connection, mirrored: mirrored)
