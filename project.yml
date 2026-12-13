@@ -12,8 +12,8 @@ targets:
       - path: DualCamera
         excludes:
           - Assets.xcassets
-    resources:
-      - DualCamera/Assets.xcassets
+      - path: DualCamera/Assets.xcassets
+        buildPhase: resources
     info:
       path: DualCamera/Info.plist
       properties:
