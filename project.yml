@@ -9,7 +9,11 @@ targets:
     type: application
     platform: iOS
     sources:
-      - DualCamera
+      - path: DualCamera
+        excludes:
+          - Assets.xcassets
+    resources:
+      - DualCamera/Assets.xcassets
     info:
       path: DualCamera/Info.plist
       properties:
